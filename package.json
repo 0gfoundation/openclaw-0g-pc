@@ -6,7 +6,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dragon888code/openclaw-0g-provider.git"
+    "url": "git+https://github.com/0gfoundation/openclaw-0g-pc.git"
   },
   "files": [
     "index.js",
