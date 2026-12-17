@@ -1,4 +1,4 @@
-# openclaw-0g-pc
+# @0glabs/openclaw-0g-pc
 
 An [OpenClaw](https://openclaw.ai) provider for [0G Private Computer](https://pc.0g.ai): every chat
 model 0G's router serves, sent as OpenAI chat completions to `https://router-api.0g.ai/v1`.
@@ -6,7 +6,7 @@ model 0G's router serves, sent as OpenAI chat completions to `https://router-api
 ## Install
 
 ```sh
-openclaw plugins install clawhub:@dragon888code/openclaw-0g-pc
+openclaw plugins install clawhub:@0glabs/openclaw-0g-pc
 export ZG_API_KEY=sk-...        # an API key from https://pc.0g.ai
 openclaw models list --refresh --provider 0g   # load 0G's model list once
 ```
@@ -14,9 +14,9 @@ openclaw models list --refresh --provider 0g   # load 0G's model list once
 Then pick a model such as `0g/glm-5.3-flash`. Keep the key out of chat transcripts: set it in your
 shell or through `openclaw onboard --zg-api-key`, never paste it into a conversation.
 
-Installed before 0.2.2 without the `@dragon888code/` prefix? ClawHub no longer resolves that name, so
-`openclaw plugins update` fails. Reinstall once with the command above plus `--force`; updates work
-again after that.
+Installed before 0.3.0? The plugin moved to the 0G Labs publisher on ClawHub, and the old package
+(`openclaw-0g-pc` or `@dragon888code/openclaw-0g-pc`) gets no more updates. Reinstall once with the
+command above plus `--force`; your config and the `0g/...` model names stay the same.
 
 ## What it does
 
