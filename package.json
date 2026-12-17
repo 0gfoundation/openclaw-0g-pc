@@ -1,6 +1,6 @@
 {
-  "name": "openclaw-0g-pc",
-  "version": "0.2.2",
+  "name": "@0glabs/openclaw-0g-pc",
+  "version": "0.3.0",
   "description": "OpenClaw provider for 0G Private Computer: every chat model 0G's router serves",
   "type": "module",
   "license": "MIT",
@@ -40,7 +40,7 @@
       "openclawVersion": "2026.11.7"
     },
     "install": {
-      "clawhubSpec": "clawhub:@dragon888code/openclaw-0g-pc",
+      "clawhubSpec": "clawhub:@0glabs/openclaw-0g-pc",
       "defaultChoice": "clawhub",
       "minHostVersion": ">=2026.11.7"
     }
