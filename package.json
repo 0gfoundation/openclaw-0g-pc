@@ -1,6 +1,6 @@
 {
   "name": "@0glabs/openclaw-0g-pc",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "OpenClaw provider for 0G Private API: every chat model 0G's router serves",
   "type": "module",
   "license": "MIT",
