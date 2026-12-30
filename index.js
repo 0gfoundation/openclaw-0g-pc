@@ -1,4 +1,4 @@
-// OpenClaw provider for 0G Private Computer (https://pc.0g.ai): every chat model 0G's router serves,
+// OpenClaw provider for 0G Private API (https://pc.0g.ai): every chat model 0G's router serves,
 // read from its public catalog, sent as OpenAI chat completions. Set ZG_API_KEY to use it (the older
 // OG_API_KEY still works; when both are set, ZG_API_KEY wins).
 import { definePluginEntry } from "openclaw/plugin-sdk/plugin-entry";
@@ -44,23 +44,23 @@ function withAttribution(ctx) {
 
 export default definePluginEntry({
 	id: "0g-pc",
-	name: "0G Private Computer",
-	description: "0G Private Computer model provider",
+	name: "0G Private API",
+	description: "0G Private API model provider",
 	register(api) {
 		api.registerProvider({
 			id: PROVIDER,
-			label: "0G Private Computer",
+			label: "0G Private API",
 			envVars: ENV_VARS,
 			auth: [
 				createProviderApiKeyAuthMethod({
 					providerId: PROVIDER,
 					methodId: "api-key",
-					label: "0G Private Computer API key",
+					label: "0G Private API key",
 					hint: "API key (sk-...) from https://pc.0g.ai",
 					optionKey: "zgApiKey",
 					flagName: "--zg-api-key",
 					envVar: "ZG_API_KEY",
-					promptMessage: "Enter your 0G Private Computer API key",
+					promptMessage: "Enter your 0G Private API key",
 					defaultModel: `${PROVIDER}/glm-5.3-flash`,
 					expectedProviders: [PROVIDER],
 				}),
