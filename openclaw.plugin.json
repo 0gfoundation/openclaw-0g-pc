@@ -1,7 +1,7 @@
 {
   "id": "0g-pc",
-  "name": "0G Private Computer",
-  "description": "0G Private Computer model provider: every chat model 0G's router serves, through one API key",
+  "name": "0G Private API",
+  "description": "0G Private API model provider: every chat model 0G's router serves, through one API key",
   "version": "0.3.0",
   "categories": [
     "models"
@@ -25,14 +25,14 @@
       "provider": "0g",
       "method": "api-key",
       "choiceId": "0g-api-key",
-      "choiceLabel": "0G Private Computer API key",
+      "choiceLabel": "0G Private API key",
       "choiceHint": "One API key for open and frontier models",
       "groupId": "0g",
-      "groupLabel": "0G Private Computer",
+      "groupLabel": "0G Private API",
       "optionKey": "zgApiKey",
       "cliFlag": "--zg-api-key",
       "cliOption": "--zg-api-key <key>",
-      "cliDescription": "0G Private Computer API key"
+      "cliDescription": "0G Private API key"
     }
   ],
   "configSchema": {

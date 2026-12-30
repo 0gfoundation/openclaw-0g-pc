@@ -1,6 +1,6 @@
 # @0glabs/openclaw-0g-pc
 
-An [OpenClaw](https://openclaw.ai) provider for [0G Private Computer](https://pc.0g.ai): every chat
+An [OpenClaw](https://openclaw.ai) provider for [0G Private API](https://pc.0g.ai): every chat
 model 0G's router serves, sent as OpenAI chat completions to `https://router-api.0g.ai/v1`.
 
 ## Install
